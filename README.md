@@ -66,6 +66,7 @@
 | [3525-find-x-value-of-array-ii](https://github.com/Git-alt2003/Leetcode/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Git-alt2003/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Git-alt2003/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Git-alt2003/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Git-alt2003/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Git-alt2003/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Git-alt2003/Leetcode/tree/master/3665-twisted-mirror-path-count) |
@@ -108,6 +109,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/Git-alt2003/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Git-alt2003/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Git-alt2003/Leetcode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Git-alt2003/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Git-alt2003/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Git-alt2003/Leetcode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3934-smallest-unique-subarray](https://github.com/Git-alt2003/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -327,6 +329,7 @@
 | [0078-subsets](https://github.com/Git-alt2003/Leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Git-alt2003/Leetcode/tree/master/0089-gray-code) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Git-alt2003/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Git-alt2003/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Git-alt2003/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Git-alt2003/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Git-alt2003/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -441,6 +444,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Git-alt2003/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Git-alt2003/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Git-alt2003/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Git-alt2003/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Git-alt2003/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -461,6 +465,7 @@
 | [1254-number-of-closed-islands](https://github.com/Git-alt2003/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Git-alt2003/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Git-alt2003/Leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [3568-minimum-moves-to-clean-the-classroom](https://github.com/Git-alt2003/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Git-alt2003/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Git-alt2003/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Git-alt2003/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
