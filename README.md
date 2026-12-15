@@ -57,6 +57,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Git-alt2003/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Git-alt2003/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Git-alt2003/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Git-alt2003/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Git-alt2003/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Git-alt2003/Leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Git-alt2003/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -152,6 +153,7 @@
 | [1872-stone-game-viii](https://github.com/Git-alt2003/Leetcode/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/Git-alt2003/Leetcode/tree/master/1927-sum-game) |
 | [2409-count-days-spent-together](https://github.com/Git-alt2003/Leetcode/tree/master/2409-count-days-spent-together) |
+| [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Git-alt2003/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3360-stone-removal-game](https://github.com/Git-alt2003/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Git-alt2003/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Git-alt2003/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -254,6 +256,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Git-alt2003/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Git-alt2003/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Git-alt2003/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
+| [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Git-alt2003/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Git-alt2003/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3934-smallest-unique-subarray](https://github.com/Git-alt2003/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
@@ -306,6 +309,7 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Git-alt2003/Leetcode/tree/master/1201-ugly-number-iii) |
+| [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Git-alt2003/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Git-alt2003/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Git-alt2003/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Trie
@@ -341,6 +345,7 @@
 | [0078-subsets](https://github.com/Git-alt2003/Leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Git-alt2003/Leetcode/tree/master/0089-gray-code) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Git-alt2003/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Git-alt2003/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Git-alt2003/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Git-alt2003/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Git-alt2003/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -552,6 +557,7 @@
 | [1201-ugly-number-iii](https://github.com/Git-alt2003/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Git-alt2003/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Git-alt2003/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Git-alt2003/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Segment Tree
 |  |
 | ------- |
